@@ -1,0 +1,136 @@
+/* ===== COLOR VARIABLES ===== */
+:root {
+  --blush: #550221;
+  --rose: #790526;
+  --rose-dk: #b4062f;
+  --mauve: #610627;
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Page */
+body {
+  font-family: 'Times New Roman', Times, serif;
+  background: var(--blush);
+  background-color: #550221;
+}
+
+/* Top bar */
+.top-bar {
+  height: 6px;
+  background: linear-gradient(to right, pink, gold, purple);
+}
+
+/* ===== CONTENT LAYER ===== */
+nav, .card, h1 {
+  position: relative;
+  z-index: 1; /* keeps UI above petals */
+}
+
+/* Navigation */
+nav {
+  text-align: center;
+  padding: 1rem;
+}
+
+/* Heading */
+h1 {
+  font-size: 3rem;
+  text-align: center;
+  color: var(--mauve);
+}
+
+/* Card */
+.card {
+  background: white;
+  padding: 1.5rem;
+  margin: 2rem auto;
+  max-width: 400px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* Inputs */
+input, select {
+  width: 100%;
+  padding: 0.7rem;
+  margin-top: 0.5rem;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  outline: none;
+}
+
+/* Focus effect */
+input:focus, select:focus {
+  border-color: var(--rose);
+}
+
+/* Buttons */
+button {
+  width: 100%;
+  padding: 0.8rem;
+  margin-top: 1rem;
+  border: none;
+  border-radius: 12px;
+  background: var(--rose);
+  color: white;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+/* Hover effect */
+button:hover {
+  background: var(--rose-dk);
+}
+
+/* Active gender button */
+button.active {
+  background: var(--mauve);
+}
+
+/* ===== RESULT PANEL ===== */
+.result-panel {
+  display: none;
+  text-align: center;
+  margin-top: 1.5rem;
+  animation: fadeIn 0.5s ease;
+}
+
+/* Result text */
+#result-name {
+  font-size: 2rem;
+  color: var(--rose-dk);
+}
+
+#result-day {
+  color: var(--mauve);
+  margin-bottom: 0.5rem;
+}
+
+/* Fade animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+/* PARAGRAPH */
+p {
+  text-align: center;
+}
+/*STRONG */
+strong {
+  display: block;
+  text-align: center;
+  font-size: 1.5rem;
+  color: var(--mauve);
+  margin-bottom: 0.5rem;
+}
+strong
+
+{
+  color: antiquewhite;
+}
